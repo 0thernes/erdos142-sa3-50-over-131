@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SA3Lower50_131.Palomar.target_all_atoms_nonneg",
+    "SA3Lower50_131.Palomar.target_pair_3ap_obstruction",
+    "SA3Lower50_131.Palomar.target_cramer_specialization",
+    "SA3Lower50_131.Palomar.target_literal_refutes_8_over_21",
+    "SA3Lower50_131.Palomar.target_strict_rational_ladder"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "definition_names": []
+}

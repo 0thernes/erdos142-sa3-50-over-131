@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Compact 11-Integer Round-3 Sherali-Adams Witness 50/131 > 8/21 and Choice-Free 3x3 Cramer Specialization Bridge for 3-AP Hypergraphs"
+message: "If you use this Lean 4 formalization or preprint, please cite it as below."
+type: software
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, Washington, USA"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: "Apache-2.0"
+repository-code: "https://github.com/0thernes/erdos142-sa3-50-over-131"

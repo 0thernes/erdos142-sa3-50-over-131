@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "sa3_50_over_131",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

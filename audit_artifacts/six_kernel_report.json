@@ -1,0 +1,49 @@
+{
+  "repo": "erdos142-sa3-50-over-131",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "theorem_names": [
+    "SA3Lower50_131.Palomar.target_all_atoms_nonneg",
+    "SA3Lower50_131.Palomar.target_pair_3ap_obstruction",
+    "SA3Lower50_131.Palomar.target_cramer_specialization",
+    "SA3Lower50_131.Palomar.target_literal_refutes_8_over_21",
+    "SA3Lower50_131.Palomar.target_strict_rational_ladder"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "kernels": {
+    "1_lean_lake_build": {
+      "ok": true,
+      "sec": 16.06
+    },
+    "2a_leanchecker_fresh": {
+      "ok": true,
+      "sec": 57.99
+    },
+    "2b_leanchecker_paranoid": {
+      "ok": true,
+      "sec": 76.23
+    },
+    "3_lean4lean": {
+      "ok": false,
+      "abi_mismatch": true,
+      "sec": 2.97
+    },
+    "4_con_leche": {
+      "ok": true,
+      "sec": 6.38
+    },
+    "5_con_ron": {
+      "ok": true,
+      "sec": 3.64
+    },
+    "6_nanoda_bin": {
+      "ok": true,
+      "sec": 4.5,
+      "stdout": "Checked 2131 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]"
+    }
+  },
+  "all_5_operational_kernels_passed": true
+}

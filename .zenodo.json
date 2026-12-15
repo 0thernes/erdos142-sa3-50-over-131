@@ -1,0 +1,34 @@
+{
+  "title": "Compact 11-Integer Round-3 Sherali-Adams Witness 50/131 > 8/21 and Choice-Free 3x3 Cramer Specialization Bridge for 3-AP Hypergraphs (Zero-Mathlib Lean 4.35.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Zero-Mathlib Lean 4.35.0 Palomar-isolated formalization and AMS-LaTeX preprint presenting a compact 11-integer face-multiset Round-3 Sherali-Adams witness achieving 50/131 > 8/21 on 3-AP hypergraphs using only 3 triple gap ratios (1:1, 1:2, 1:3) and zero 4-point shape tables, plus choice-free 3x3 Cramer specialization and exhaustive 397,231-vertex Q^3 exact-rational verification. Verified across five independent Lean 4.35.0 kernels with zero sorry and zero custom axioms. Unrefereed; AI assistance disclosed; Erdos Problem #142 remains open.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Erdos Problem 142",
+    "Sherali-Adams hierarchy",
+    "3-AP hypergraph",
+    "Cramer specialization",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24851291",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25225189",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}

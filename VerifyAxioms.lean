@@ -1,0 +1,13 @@
+module
+
+public import Solution
+
+#print axioms SA3Lower50_131.Palomar.target_all_atoms_nonneg
+#print axioms SA3Lower50_131.Palomar.target_pair_3ap_obstruction
+#print axioms SA3Lower50_131.Palomar.target_cramer_specialization
+#print axioms SA3Lower50_131.Palomar.target_literal_refutes_8_over_21
+#print axioms SA3Lower50_131.Palomar.target_strict_rational_ladder
+#print axioms SA3Lower50_131.triTag_affine_inv
+#print axioms SA3Lower50_131.cramer_3x3_identity
+#print axioms SA3Lower50_131.all_256_atoms_nonneg_fin
+#print axioms SA3Lower50_131.w30_obstruction_passes_50_131

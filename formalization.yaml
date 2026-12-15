@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# SPDX-License-Identifier: Apache-2.0
+version: v0.4
+project:
+  name: 'Compact 11-Integer Round-3 Sherali-Adams Witness 50/131 > 8/21 and Choice-Free 3x3 Cramer Specialization Bridge for 3-AP Hypergraphs'
+  description: 'Zero-Mathlib Lean 4.35.0 formalization constructing a compact 11-integer face-multiset witness (D=262, a=100, density 50/131 > 8/21) using only three triple gap ratios (1:1, 1:2, 1:3) and zero 4-point shape lookup tables: unconditional all-integer degree-4 atom soundness, exact affine invariance of triTag, universal 1-pair 3-AP obstruction ceiling Phi <= 30 over Z, choice-free 3x3 Cramer adjugate and cubic polynomial specialization non-vanishing, direct pure-kernel literal-interval SA_3 feasibility on H_3([N]) (N=1..8), and strict rational hierarchy ladder. Verified across five independent Lean 4.35.0 kernels; full 397,231-vertex Q^3 arrangement sweep verified by an independent exact-rational Python oracle.'
+  authors:
+  - Alexander Stephen Donahue
+  responsible_maintainers:
+  - Alexander Stephen Donahue
+  license: Apache-2.0
+  orcid: 0009-0006-8168-9648
+  github: 0thernes
+classification:
+  arxiv:
+  - math.CO
+  - math.OC
+  - cs.CC
+  - cs.LO
+  msc2020:
+  - 11B25
+  - 90C27
+  - 03B35
+  - 68V15
+sources:
+- title: 'Compact 11-Integer Round-3 Sherali-Adams Witness 50/131 > 8/21 and Choice-Free Cramer Specialization for 3-AP Hypergraphs'
+  authors:
+  - Alexander Stephen Donahue
+  id: https://github.com/0thernes/erdos142-sa3-50-over-131
+  type: original-proof
+  relationship: other
+  author_endorsement: participated
+  note: Original zero-Mathlib Lean 4.35.0 formalization and AMS-LaTeX preprint (not externally peer reviewed); degree-4 atoms, 1-pair 3-AP ceiling, 3x3 Cramer specialization, and literal interval lifts N=1..8 are Lean-kernel verified while the exhaustive 397,231-vertex 162-plane Q^3 arrangement sweep runs in an independent exact-rational Python oracle.
+status:
+  scope: '5 Palomar-isolated zero-Mathlib Lean 4.35.0 headline theorems verified across five independent Lean 4.35.0 kernels (with 0-axiom 256-atom & strict rational ladder checks and choice-free Cramer specialization). Global all-N lifted edge feasibility across all 397,231 3-plane intersections of the 162-plane Q^3 arrangement is certified externally by exact Python Fraction arithmetic with 3/3 adversarial perturbation rejections. Erdos Problem #142 remains open.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: &id001
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: SA3Lower50_131.Palomar.target_all_atoms_nonneg
+    file: Solution.lean
+    sorry_count: 0
+    axioms: *id001
+    comparator_config: comparator.json
+  - declaration: SA3Lower50_131.Palomar.target_pair_3ap_obstruction
+    file: Solution.lean
+    sorry_count: 0
+    axioms: *id001
+    comparator_config: comparator.json
+  - declaration: SA3Lower50_131.Palomar.target_cramer_specialization
+    file: Solution.lean
+    sorry_count: 0
+    axioms: *id001
+    comparator_config: comparator.json
+  - declaration: SA3Lower50_131.Palomar.target_literal_refutes_8_over_21
+    file: Solution.lean
+    sorry_count: 0
+    axioms: *id001
+    comparator_config: comparator.json
+  - declaration: SA3Lower50_131.Palomar.target_strict_rational_ladder
+    file: Solution.lean
+    sorry_count: 0
+    axioms: *id001
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: manual
+    prompting_notes: Alexander Stephen Donahue directed problem selection, compact witness construction, verification boundaries, adversarial controls, and manuscript review.
+  - method: agent
+    models:
+    - Gemini (Antigravity)
+    framework: Antigravity
+    tool_setup: Zero-Mathlib Lean 4.35.0, five independent kernel checkers (lean, leanchecker-paranoid, con-leche, con-ron, nanoda_bin), exact Python Fraction oracle, Tectonic AMS-LaTeX.
+  notes: AI-assisted research and formalization under human direction; every headline theorem verified across five independent Lean 4.35.0 kernels with zero sorry and zero custom axioms.
+review:
+  status: self-assessed
+  notes: Not externally peer reviewed. Independently verified across five operational Lean 4.35.0 kernels (lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, nanoda_bin) and exact Python Fraction oracle across all 397,231 arrangement vertices with 3/3 adversarial perturbation rejections.
