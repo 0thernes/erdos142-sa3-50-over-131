@@ -23,7 +23,8 @@ jobs:
         run: |
           lake build
           lake env lean -DwarningAsError=true VerifyAxioms.lean
-          lake env leanchecker --fresh SA3Refutes8Over21 Solution
+          lake env leanchecker --fresh SA3Refutes8Over21
+          lake env leanchecker --fresh Solution
 
       - name: Verify SHA-256 manifest
         run: sha256sum -c SHA256SUMS.txt
