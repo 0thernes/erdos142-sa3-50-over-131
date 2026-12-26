@@ -39,7 +39,7 @@ sources:
   location: Round-2 and Round-3 Sherali-Adams benchmarks (8/21, 5/13, 952/2475, 7776/20165, 6/13)
   relationship: background
   author_endorsement: participated
-- title: 'Shattering Sherali-Adams Upper Bounds on k-AP Hypergraphs'
+- title: 'Certified Round-3, Round-4, and Round-5 Sherali-Adams Hierarchy Bounds for 3-AP and 4-AP Hypergraphs'
   authors:
   - Alexander Stephen Donahue
   id: https://doi.org/10.5281/zenodo.25225189
