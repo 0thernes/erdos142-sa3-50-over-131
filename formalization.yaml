@@ -3,7 +3,7 @@
 version: v0.4
 project:
   name: 'Compact 11-Integer Round-3 Sherali-Adams Witness 50/131 > 8/21 and Choice-Free 3x3 Cramer Specialization Bridge for 3-AP Hypergraphs'
-  description: 'Zero-Mathlib Lean 4.35.0 formalization constructing a compact 11-integer face-multiset witness (D=262, a=100, density 50/131 > 8/21) using only three triple gap ratios (1:1, 1:2, 1:3) and zero 4-point shape lookup tables: unconditional all-integer degree-4 atom soundness, exact affine invariance of triTag, universal 1-pair 3-AP obstruction ceiling Phi <= 30 over Z, choice-free 3x3 Cramer adjugate and cubic polynomial specialization non-vanishing, direct pure-kernel literal-interval SA_3 feasibility on H_3([N]) (N=1..8), and strict rational hierarchy ladder. Verified across five independent Lean 4.35.0 kernels; full 397,231-vertex Q^3 arrangement sweep verified by an independent exact-rational Python oracle.'
+  description: 'Zero-Mathlib Lean 4.35.0 formalization of five structural theorems for a compact 11-integer face-multiset Round-3 Sherali-Adams witness (D=262, a=100, density 50/131 > 8/21) on 3-AP hypergraphs using only three triple gap ratios (1:1, 1:2, 1:3) and zero 4-point shape tables: (1) unconditional all-integer nonnegativity of all 16 degree-4 atoms; (2) universal 1-pair 3-AP obstruction ceiling Phi <= 30 over Z; (3) choice-free cubic polynomial specialization non-vanishing for 3D affine arrangements; (4) direct literal-interval lifted edge feasibility on H_3([N]) for N <= 8 with 50/131 > 8/21; and (5) zero-axiom strict rational hierarchy ordering. Challenge.lean holds five statement-only sorry placeholders discharged without sorry in Solution.lean.'
   authors:
   - Alexander Stephen Donahue
   responsible_maintainers:
@@ -23,19 +23,34 @@ classification:
   - 03B35
   - 68V15
 sources:
-- title: 'Compact 11-Integer Round-3 Sherali-Adams Witness 50/131 > 8/21 and Choice-Free Cramer Specialization for 3-AP Hypergraphs'
+- title: 'An 11-Integer Face-Multiset Round-3 Sherali-Adams Lower Bound SA_3(H_3(N)) >= (50/131)N > (8/21)N with Lean 4 Kernel Foundations'
   authors:
   - Alexander Stephen Donahue
-  id: https://github.com/0thernes/erdos142-sa3-50-over-131
+  id: https://doi.org/10.5281/zenodo.25246104
   type: original-proof
   relationship: other
   author_endorsement: participated
-  note: Original zero-Mathlib Lean 4.35.0 formalization and AMS-LaTeX preprint (not externally peer reviewed); degree-4 atoms, 1-pair 3-AP ceiling, 3x3 Cramer specialization, and literal interval lifts N=1..8 are Lean-kernel verified while the exhaustive 397,231-vertex 162-plane Q^3 arrangement sweep runs in an independent exact-rational Python oracle.
+  note: Unrefereed companion AMS-LaTeX preprint and zero-Mathlib Lean 4.35.0 formalization; all-N lifted edge exhaustion for N > 8 across 397,231 vertices of the 162-plane Q^3 arrangement is verified externally by exact integer arithmetic in verify_sa3_50_131.py.
+- title: 'Structural Boundaries, Tri-Certified Automaton Flows, Opposite Saturation Laws, and Polytope Blindness Around Erdos Problem #142'
+  authors:
+  - Alexander Stephen Donahue
+  id: https://doi.org/10.5281/zenodo.24851291
+  type: article
+  location: Round-2 and Round-3 Sherali-Adams benchmarks (8/21, 5/13, 952/2475, 7776/20165, 6/13)
+  relationship: background
+  author_endorsement: participated
+- title: 'Shattering Sherali-Adams Upper Bounds on k-AP Hypergraphs'
+  authors:
+  - Alexander Stephen Donahue
+  id: https://doi.org/10.5281/zenodo.25225189
+  type: article
+  relationship: background
+  author_endorsement: participated
 status:
-  scope: '5 Palomar-isolated zero-Mathlib Lean 4.35.0 headline theorems verified across five independent Lean 4.35.0 kernels (with 0-axiom 256-atom & strict rational ladder checks and choice-free Cramer specialization). Global all-N lifted edge feasibility across all 397,231 3-plane intersections of the 162-plane Q^3 arrangement is certified externally by exact Python Fraction arithmetic with 3/3 adversarial perturbation rejections. Erdos Problem #142 remains open.'
+  scope: '5 compared headline theorems in Solution.lean (discharging the 5 statement-only sorry placeholders in Challenge.lean) with exact per-theorem axioms verified in AXIOMS.txt (one axiom-free [], one choice-free [propext, Quot.sound], three [propext, Classical.choice, Quot.sound]). All-N lifted edge feasibility for N > 8 across 397,231 arrangement vertices is certified externally by exact integer arithmetic in verify_sa3_50_131.py. Erdos Problem #142 remains open.'
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms: &id001
+  axioms:
   - propext
   - Classical.choice
   - Quot.sound
@@ -43,38 +58,49 @@ status:
   - declaration: SA3Lower50_131.Palomar.target_all_atoms_nonneg
     file: Solution.lean
     sorry_count: 0
-    axioms: *id001
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
     comparator_config: comparator.json
   - declaration: SA3Lower50_131.Palomar.target_pair_3ap_obstruction
     file: Solution.lean
     sorry_count: 0
-    axioms: *id001
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
     comparator_config: comparator.json
   - declaration: SA3Lower50_131.Palomar.target_cramer_specialization
     file: Solution.lean
     sorry_count: 0
-    axioms: *id001
+    axioms:
+    - propext
+    - Quot.sound
     comparator_config: comparator.json
   - declaration: SA3Lower50_131.Palomar.target_literal_refutes_8_over_21
     file: Solution.lean
     sorry_count: 0
-    axioms: *id001
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
     comparator_config: comparator.json
   - declaration: SA3Lower50_131.Palomar.target_strict_rational_ladder
     file: Solution.lean
     sorry_count: 0
-    axioms: *id001
+    axioms: []
     comparator_config: comparator.json
 automation:
   methods:
   - method: manual
-    prompting_notes: Alexander Stephen Donahue directed problem selection, compact witness construction, verification boundaries, adversarial controls, and manuscript review.
+    prompting_notes: Alexander Stephen Donahue directed problem selection, witness construction, verification boundaries, adversarial controls, and manuscript review.
   - method: agent
     models:
     - Gemini (Antigravity)
     framework: Antigravity
-    tool_setup: Zero-Mathlib Lean 4.35.0, five independent kernel checkers (lean, leanchecker-paranoid, con-leche, con-ron, nanoda_bin), exact Python Fraction oracle, Tectonic AMS-LaTeX.
-  notes: AI-assisted research and formalization under human direction; every headline theorem verified across five independent Lean 4.35.0 kernels with zero sorry and zero custom axioms.
+    tool_setup: Zero-Mathlib Lean 4.35.0, GitHub Actions CI, exact Python Fraction oracle, Tectonic AMS-LaTeX.
+  notes: AI-assisted formalization and typesetting under human direction.
 review:
   status: self-assessed
-  notes: Not externally peer reviewed. Independently verified across five operational Lean 4.35.0 kernels (lean, leanchecker --fresh, leanchecker-paranoid --fresh, con-leche, con-ron, nanoda_bin) and exact Python Fraction oracle across all 397,231 arrangement vertices with 3/3 adversarial perturbation rejections.
+  notes: Not externally peer reviewed. Separately from Palomar Registry's recorded verification, the author ran GitHub Actions CI (lake build, VerifyAxioms.lean -DwarningAsError=true, lake env leanchecker --fresh) and local export checks with con-leche, con-ron, and nanoda_bin (alongside reference-toolchain leanchecker-paranoid; lean4lean skipped due to Lean 4.35.0 header mismatch; see audit_artifacts/six_kernel_report.json) plus exact-integer arrangement oracle verify_sa3_50_131.py --controls.
